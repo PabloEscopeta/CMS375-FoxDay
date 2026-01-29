@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<head>
+	<title>Fox Day Registration</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	
+	<header>
+		<h1> Register for Fox Day! </h1>
+		<nav>
+			<a href = "index.html">Homepage</a> |
+			<a href = "events.php">View Fox Day Events</a>
+		</nav>
+	</header>
+
+	<main>
+		
+		<form action = "process.php" method = "POST">
+
+			<label>Student Name:</label>
+			<input type ="text" name = "name" required>
+
+			<label>Email:</label>
+			<input type = "email" name = "email" required>
+
+			<label>Select an Event:</label>
+			<select name="event" required> 
+				<option value = ""> Choose an Event! </option>
+				<option value = "Morning Fireworks"> Morning Fireworks </option>
+				<option value = "All You Can Eat Breakfast Contest"> All You Can Eat Breakfast Contest </option>
+				<option value = "All You Can Eat Luncheon"> All You Can Eat Luncheon </option>
+				<option value = "FINAL FEAST: DINNER"> FINAL FEAST: DINNER </option>
+				<option value = "Laketime Kite Flying"> Laketime Kite Flying </option>
+				<option value = "Fox Day Boat Ride"> Fox Day Boat Ride </option>
+				<option value = "Fox Day 1956: A Historical Re-Enactment"> Fox Day 1956: A Historical Re-Enactment </option>
+				<option value = "Unleash the Mustela Furo"> Unleash the Mustela Furo </option>
+				<option value = "FireFoxFlight"> FireFoxFlight </option>
+				<option value = "Flying Fox Watching"> Flying Fox Watching </option>
+				<option value = "Bring your Fox to Campus Hour!"> Bring your Fox to Campus Hour! </option>
+			</select>
+
+			<label>What year are you?</label>
+			<select name="year">
+				<option value = "Freshman"> Freshman (1st year)</option>
+				<option value = "Sophomore"> Sophomore (2nd year)</option>
+				<option value = "Junior"> Junior (3rd year)</option>
+				<option value = "Senior"> Senior (4th year)</option>
+				<option value = "SeniorElite"> Beyond Academic Grasp (-+5th?_year???)</option>
+			</select>
+
+			<label>What are you most excited about?</label>
+			<textarea name = "message"></textarea>
+
+			<label> 
+				<input type = "checkbox" name = "secret" value = "yes">
+				I promise to keep the Fox Day surprise a secret. Trust frfr. Pinky Swear.
+			</label>
+
+			<button type = "submit">Register</button>
+		</form>
+	</main>
+
+</body>

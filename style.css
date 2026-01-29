@@ -1,0 +1,46 @@
+body {
+    font-family: Courier New, Courier, monospace;
+    background-color: #fff7ed;
+    margin: 0;
+    padding: 0;
+}
+
+header, footer {
+    background-color: #f97316;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    display: inline-block;
+    background-color: #f97316;
+    color: white;
+    padding: 8px 14px;
+    margin: 0 7px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #ea580c;
+}
+
+main {
+    padding: 20px;
+}
+
+.event-card, .confirmation {
+    background: white;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+form input, form select, form textarea, button {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 8px;
+}
